@@ -2,7 +2,7 @@
 
 Aplicación móvil de **Kari-itos Store**, desarrollada con Flutter y Dart.
 
-Este proyecto contiene la aplicación móvil del sistema, permitiendo ofrecer funcionalidades de gestión y consulta desde dispositivos móviles.
+Este proyecto contiene la aplicación móvil de la plataforma Kari-itos Store, diseñada para facilitar el acceso a sus funcionalidades desde dispositivos móviles.
 
 ## Tecnologías
 
@@ -12,7 +12,7 @@ Este proyecto contiene la aplicación móvil del sistema, permitiendo ofrecer fu
 
 ## Requisitos previos
 
-- Flutter SDK instalado.
+- Flutter SDK.
 - Dart SDK.
 - Android Studio o Visual Studio Code.
 - Emulador Android o dispositivo físico.
@@ -25,19 +25,19 @@ Clonar el repositorio:
 git clone https://github.com/T-U-M-A-K-I/Kari-itos-Mobile.git
 ```
 
-Ingresar al proyecto:
+Ingresar al directorio:
 
 ```bash
 cd Kari-itos-Mobile
 ```
 
-Instalar dependencias:
+Instalar las dependencias:
 
 ```bash
 flutter pub get
 ```
 
-## Ejecutar la aplicación
+## Ejecución
 
 Verificar los dispositivos disponibles:
 
@@ -59,21 +59,21 @@ Generar APK:
 flutter build apk --release
 ```
 
-Generar App Bundle:
+Generar Android App Bundle:
 
 ```bash
 flutter build appbundle --release
 ```
 
-## Análisis de código
+## Análisis y pruebas
 
-Ejecutar el analizador estático:
+Analizar el código:
 
 ```bash
 flutter analyze
 ```
 
-Ejecutar pruebas:
+Ejecutar las pruebas:
 
 ```bash
 flutter test
@@ -83,9 +83,10 @@ flutter test
 
 - [Documentación oficial de Flutter](https://docs.flutter.dev/)
 - [Documentación de Dart](https://dart.dev/)
-- [Flutter packages](https://pub.dev/)
+- [Flutter Packages](https://pub.dev/)
 
 ---
 
 **Kari-itos Store**  
 Mobile | T-U-M-A-K-I
+clear
